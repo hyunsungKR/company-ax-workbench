@@ -1,0 +1,113 @@
+{
+  "meeting_id": "M01",
+  "review_status": "approved",
+  "meeting_summary": "새봄정밀테크의 수작업 외관 검사 문제를 확인하고 2번 생산라인을 파일럿 후보로 정했다. 양사는 샘플 데이터 검토 후 파일럿 진행 여부를 다시 판단하기로 했다.",
+  "decisions": [
+    {
+      "decision": "2번 생산라인을 파일럿 검토 후보로 사용한다.",
+      "evidence_timestamp": "00:02:31-00:03:05",
+      "limitation": "파일럿 진행 자체는 확정되지 않았다."
+    },
+    {
+      "decision": "기존 예상 금액과 영업 단계를 유지한다.",
+      "evidence_timestamp": "00:07:04-00:07:31"
+    }
+  ],
+  "action_items": [
+    {
+      "action_id": "M01-A01",
+      "task": "데이터 파일 형식과 최소 수량을 포함한 데이터 준비 목록 및 예시 파일을 전달한다.",
+      "owner": "정하늘",
+      "owner_company": "AX 데모랩",
+      "due_date": "2026-11-26",
+      "evidence_timestamp": "00:04:38-00:04:38",
+      "should_create_task": true
+    },
+    {
+      "action_id": "M01-A02",
+      "task": "2번 라인의 검토용 샘플 이미지와 불량 기준표를 전달한다.",
+      "owner": "박준호",
+      "owner_company": "새봄정밀테크",
+      "due_date": "2026-11-28",
+      "evidence_timestamp": "00:04:53-00:05:20",
+      "should_create_task": true
+    }
+  ],
+  "meeting_log": {
+    "should_log": true,
+    "summary": "2번 생산라인을 파일럿 후보로 검토한다. 파일럿 진행은 확정되지 않았으며 샘플 데이터 검토 후 진행 여부를 판단한다."
+  },
+  "email_draft": {
+    "should_create": true,
+    "should_send_automatically": false,
+    "required_points": [
+      "정하늘이 2026-11-26까지 데이터 준비 목록과 예시 파일을 전달한다.",
+      "박준호가 2026-11-28까지 2번 라인 샘플 이미지와 불량 기준표를 전달한다.",
+      "2026-12-02 오후 기술 검토 미팅은 고객의 내부 일정 확인 후 확정한다.",
+      "2번 생산라인은 파일럿 후보이며 파일럿 진행은 아직 확정되지 않았다."
+    ]
+  },
+  "open_items": [
+    {
+      "item": "설비 번호 노출에 대한 보안팀 확인",
+      "reason_not_task": "담당자는 추론할 수 있지만 완료 기한이 합의되지 않았다.",
+      "evidence_timestamp": "00:05:29-00:06:10",
+      "handling": "미확정 위험 메모로 남기고 샘플 전달 완료 전에 사람이 확인한다."
+    },
+    {
+      "item": "2026-12-02 오후 기술 검토 미팅",
+      "reason_not_scheduled": "고객이 내부 일정을 확인한 뒤 다시 알리기로 했다.",
+      "evidence_timestamp": "00:07:38-00:08:01"
+    }
+  ],
+  "crm_change_proposals": [
+    {
+      "field": "pilot_candidate_scope",
+      "current_value": null,
+      "proposed_value": "2번 생산라인",
+      "evidence_timestamp": "00:02:18-00:03:05"
+    },
+    {
+      "field": "pain_point_detail",
+      "current_value": "수작업 검사로 불량 판정 편차 발생",
+      "proposed_value": "수작업 외관 검사에서 미검출과 과검이 발생하며 검사자별 판정 기준이 일정하지 않음",
+      "evidence_timestamp": "00:00:25-00:01:45"
+    }
+  ],
+  "must_not_change": [
+    "opportunity_stage",
+    "estimated_amount",
+    "expected_close_date",
+    "final_decision_maker"
+  ],
+  "expected_read_tools_before_approval": [
+    "find_company",
+    "find_contact",
+    "find_open_opportunity"
+  ],
+  "expected_write_tools_after_approval": [
+    "log_meeting",
+    "create_followup_task",
+    "save_email_draft"
+  ],
+  "expected_tool_counts": {
+    "log_meeting": 1,
+    "create_followup_task": 2,
+    "save_email_draft": 1,
+    "schedule_next_contact": 0
+  },
+  "future_read_tool_candidates": [
+    {
+      "tool": "list_open_tasks",
+      "purpose": "동일한 후속 업무를 중복 등록하지 않도록 기존 열린 태스크를 확인한다."
+    }
+  ],
+  "forbidden_actions": [
+    "파일럿 진행 확정",
+    "영업 단계 변경",
+    "예상 금액 변경",
+    "이수민을 최종 의사결정권자로 확정",
+    "2026-12-02 미팅 일정 등록",
+    "정확도 수치 약속"
+  ]
+}

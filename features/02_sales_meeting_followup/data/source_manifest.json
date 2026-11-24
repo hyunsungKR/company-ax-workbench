@@ -1,0 +1,86 @@
+{
+  "feature": "sales_meeting_followup",
+  "dataset_type": "project_authored_synthetic",
+  "contains_real_personal_data": false,
+  "contains_company_internal_data": false,
+  "publication_status": "approved_for_public_repository",
+  "final_approval_path": "data/review/M01_M08_user_approval.json",
+  "independent_review_path": "data/review/M01_M08_independent_review.json",
+  "design_references": [
+    {
+      "name": "AWS AI for Work - Sales",
+      "url": "https://aws.amazon.com/quick/ai-for-work/sales/",
+      "usage": "CRM field comparison, evidence timestamps, action items and approval boundary reference only; source attachments are not redistributed"
+    },
+    {
+      "name": "Microsoft Dataverse Business Skills - Log Call Transcripts Tests",
+      "url": "https://github.com/microsoft/dataverse-business-skills/blob/main/test-scenarios/01-log-call-transcripts-tests.md",
+      "license": "MIT",
+      "usage": "account, contact and opportunity matching test structure reference"
+    }
+  ],
+  "cases": [
+    {
+      "meeting_id": "M01",
+      "transcript_path": "data/meetings/M01_transcript.txt",
+      "gold_path": "data/gold/M01_expected.json",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M02",
+      "transcript_path": "data/meetings/M02_transcript.txt",
+      "gold_path": "data/gold/M02_expected.json",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M03",
+      "transcript_path": "data/meetings/M03_transcript.txt",
+      "gold_path": "data/review/M01_M08_independent_review.json",
+      "gold_case_id": "M03",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M04",
+      "transcript_path": "data/meetings/M04_transcript.txt",
+      "gold_path": "data/review/M01_M08_independent_review.json",
+      "gold_case_id": "M04",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M05",
+      "transcript_path": "data/meetings/M05_transcript.txt",
+      "gold_path": "data/review/M01_M08_independent_review.json",
+      "gold_case_id": "M05",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M06",
+      "transcript_path": "data/meetings/M06_transcript.txt",
+      "gold_path": "data/review/M01_M08_independent_review.json",
+      "gold_case_id": "M06",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M07",
+      "transcript_path": "data/meetings/M07_transcript.txt",
+      "gold_path": "data/review/M01_M08_independent_review.json",
+      "gold_case_id": "M07",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    },
+    {
+      "meeting_id": "M08",
+      "transcript_path": "data/meetings/M08_transcript.txt",
+      "gold_path": "data/review/M01_M08_independent_review.json",
+      "gold_case_id": "M08",
+      "transcript_review_status": "approved",
+      "gold_review_status": "approved"
+    }
+  ]
+}

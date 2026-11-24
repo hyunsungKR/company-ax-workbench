@@ -1,0 +1,21 @@
+{
+  "feature": "sales_meeting_followup",
+  "approved_at": "2026-11-24",
+  "approved_by": "project_owner",
+  "approval_scope": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08"
+  ],
+  "independent_review_result": {
+    "pass": 8,
+    "needs_revision": 0
+  },
+  "status": "approved",
+  "note": "사용자가 M01부터 M08까지 합성 회의록과 독립 검수 결과를 일괄 승인했다."
+}

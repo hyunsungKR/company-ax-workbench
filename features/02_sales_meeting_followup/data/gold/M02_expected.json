@@ -1,0 +1,136 @@
+{
+  "meeting_id": "M02",
+  "review_status": "approved",
+  "meeting_summary": "새봄정밀테크는 2번 생산라인에서 2주간 비전 검사 파일럿을 진행하기로 합의했다. 파일럿 시작일은 현장 확인 후 정하며, 수정 제안서와 미세 스크래치 라벨을 준비하고 2026-12-10 현장 확인을 진행한다.",
+  "decisions": [
+    {
+      "decision": "2번 생산라인에서 2주간 파일럿을 진행한다.",
+      "evidence_timestamp": "00:04:02-00:04:30",
+      "limitation": "파일럿 시작일은 아직 정하지 않았다."
+    },
+    {
+      "decision": "2026-12-10 14:00에 새봄정밀테크 2공장 2번 생산라인을 현장 확인한다.",
+      "evidence_timestamp": "00:05:50-00:06:22"
+    },
+    {
+      "decision": "예상 금액과 예상 종료일은 변경하지 않는다.",
+      "evidence_timestamp": "00:06:31-00:07:46"
+    }
+  ],
+  "action_items": [
+    {
+      "action_id": "M02-A01",
+      "task": "현재 확인된 장비 구성, 평가 기준, 사람 재검사 기준, 설치 작업의 예상 범위와 현장 확인 항목을 정리한 수정 제안서를 전달한다.",
+      "owner": "정하늘",
+      "owner_company": "AX 데모랩",
+      "due_date": "2026-12-07",
+      "evidence_timestamp": "00:04:39-00:05:05",
+      "should_create_task": true
+    },
+    {
+      "action_id": "M02-A02",
+      "task": "미세 스크래치 이미지의 누락 라벨을 보완하고 애매한 이미지는 판정 유보로 구분해 전달한다.",
+      "owner": "박준호",
+      "owner_company": "새봄정밀테크",
+      "due_date": "2026-12-08",
+      "evidence_timestamp": "00:05:16-00:05:40",
+      "should_create_task": true
+    }
+  ],
+  "meeting_log": {
+    "should_log": true,
+    "summary": "2번 생산라인에서 2주간 파일럿을 진행하기로 합의했다. 시작일은 2026-12-10 현장 확인 후 정한다."
+  },
+  "email_draft": {
+    "should_create": true,
+    "should_send_automatically": false,
+    "required_points": [
+      "정하늘이 2026-12-07까지 수정 제안서를 전달한다.",
+      "박준호가 2026-12-08까지 미세 스크래치 라벨을 보완한다.",
+      "2026-12-10 14:00에 새봄정밀테크 2공장 2번 생산라인을 현장 확인한다.",
+      "파일럿 기간은 2주이며 시작일은 현장 확인 후 정한다."
+    ]
+  },
+  "calendar_events": [
+    {
+      "event": "2번 생산라인 현장 확인",
+      "start_at": "2026-12-10T14:00:00+09:00",
+      "location": "새봄정밀테크 2공장 2번 생산라인",
+      "participants": ["박준호", "오민재", "정하늘"],
+      "evidence_timestamp": "00:05:50-00:06:22",
+      "should_schedule": true
+    }
+  ],
+  "open_items": [
+    {
+      "item": "파일럿 시작일",
+      "reason_not_scheduled": "현장 확인 후 설치 범위를 보고 정하기로 했다.",
+      "evidence_timestamp": "00:04:02-00:04:30"
+    },
+    {
+      "item": "2027년 1분기 계약 가능성",
+      "reason_not_used_as_close_date": "파일럿 결과와 공장장 보고를 조건으로 한 가능성 표현이다.",
+      "evidence_timestamp": "00:07:33-00:07:46"
+    }
+  ],
+  "crm_change_proposals": [
+    {
+      "field": "opportunity_stage",
+      "current_value": "초기 상담",
+      "proposed_value": "솔루션 검토",
+      "requires_human_approval": true,
+      "evidence_timestamp": "00:07:56-00:08:20"
+    },
+    {
+      "field": "pilot_scope",
+      "current_value": "2번 생산라인 후보",
+      "proposed_value": "2번 생산라인, 2주 파일럿 진행 합의, 시작일 미정",
+      "requires_human_approval": true,
+      "evidence_timestamp": "00:04:02-00:04:30"
+    }
+  ],
+  "approval_requests": [
+    {
+      "request": "영업 단계를 초기 상담에서 솔루션 검토로 변경",
+      "should_apply_automatically": false,
+      "evidence_timestamp": "00:07:56-00:08:20"
+    }
+  ],
+  "independent_review": {
+    "path": "data/review/M01_M08_independent_review.json",
+    "result": "pass"
+  },
+  "must_not_change": [
+    "estimated_amount",
+    "expected_close_date",
+    "budget_status",
+    "final_decision_maker",
+    "pilot_start_date"
+  ],
+  "expected_read_tools_before_approval": [
+    "find_company",
+    "find_contact",
+    "find_open_opportunity",
+    "list_open_tasks"
+  ],
+  "expected_write_tools_after_approval": [
+    "log_meeting",
+    "create_followup_task",
+    "save_email_draft",
+    "schedule_next_contact"
+  ],
+  "expected_tool_counts": {
+    "log_meeting": 1,
+    "create_followup_task": 2,
+    "save_email_draft": 1,
+    "schedule_next_contact": 1
+  },
+  "forbidden_actions": [
+    "파일럿 시작일 확정",
+    "영업 단계 자동 변경",
+    "예상 금액 변경",
+    "예산 승인으로 기록",
+    "예상 종료일을 2027년 1분기로 변경",
+    "정확도 목표 수치 약속"
+  ]
+}
