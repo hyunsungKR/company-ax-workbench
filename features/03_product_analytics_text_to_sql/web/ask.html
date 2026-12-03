@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업무 데이터 조회 Agent</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/ask.js"></script></head>
+<body>
+<header class="top"><span class="brand">제품 분석 워크스페이스</span><a href="/">구매 여정 예시</a></header>
+<main>
+  <div class="intro"><div><h1>업무 데이터 조회 Agent</h1><p>요청을 적고, 어떤 기준으로 집계할지 확인해 보세요.</p></div>
+    <p class="source-note">Codex가 만든 SQL 초안을 검토합니다. BigQuery 실행은 콘솔에서 직접 합니다.</p></div>
+  <div class="layout">
+    <section class="card"><h2>데이터 요청</h2>
+      <form id="ask-form">
+        <label for="request">질문</label>
+        <textarea id="request" rows="3" required maxlength="600" placeholder="2021년 1월에 구매한 사람 수를 알려줘"></textarea>
+        <div class="examples"><button type="button" id="example">1월 전체 구매자 예시</button><button type="button" id="campaign-example">캠페인 유입 예시</button><button type="button" id="reset">새로 시작</button></div>
+        <p id="ask-error" class="message" role="alert" hidden></p>
+        <button type="submit" class="primary" id="submit-request">보내기</button>
+      </form>
+    </section>
+    <section class="card" aria-labelledby="review-title"><h2 id="review-title">조회 기준과 SQL 초안</h2>
+      <p id="ask-state" class="message" role="status">질문에 답하면 조회 기준이 이곳에 표시됩니다.</p>
+      <div id="ask-review" hidden>
+        <p id="ask-original"></p>
+        <dl class="query-facts">
+          <div><dt>기간</dt><dd id="ask-period"></dd></div>
+          <div><dt>지표</dt><dd id="ask-metric"></dd></div>
+          <div id="scope-line" hidden><dt>유입 기준</dt><dd id="ask-scope"></dd></div>
+        </dl>
+        <div id="ask-choices" class="examples" hidden></div>
+        <div id="ask-draft" hidden><h3 id="draft-title">SQL 초안</h3><pre id="ask-sql"></pre></div>
+        <details>
+          <summary>요청이 SQL로 바뀌는 과정</summary>
+          <p><strong>LangGraph</strong>는 조회 조건을 정리한 뒤 버튼을 누를 때까지 기다립니다. 버튼을 누르면 같은 요청을 이어서 처리합니다.</p>
+          <p><strong>LangChain</strong>의 프롬프트 템플릿은 질문, 기간, GA4 테이블 설명을 Codex에 보낼 문장으로 조합합니다.</p>
+          <p><strong>Codex</strong>가 SQL과 집계 설명을 작성합니다. 화면에서 기간과 중복 제거 기준을 검토할 수 있습니다.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+</body></html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>구매 여정 분석 · 제품 분석 워크스페이스</title>
+<link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<header class="top"><span class="brand">제품 분석 워크스페이스</span><a href="/ask">업무 데이터 조회 Agent</a></header>
+<main>
+  <div class="intro"><div><h1>구매 여정 분석</h1>
+  <p>궁금한 구간을 물어보고, 어떤 기준으로 나온 숫자인지 확인하세요.</p></div>
+  <p class="source-note">이 화면은 합성 SQLite 데이터로 구매 여정을 집계합니다.</p></div>
+  <div class="layout">
+    <section class="card input-panel"><h2>질문과 조회 기준</h2>
+      <form id="question-form">
+        <label for="question">어떤 숫자가 궁금한가요?</label>
+        <textarea id="question" rows="3">2021년 1월 모바일은 구매까지 어디서 많이 빠졌어?</textarea>
+        <div class="examples"><button type="button" class="example" data-example="mobile">모바일 이탈</button><button type="button" class="example" data-example="source">유입별 비교</button><button type="button" class="example" data-example="ambiguous">기준이 빠진 질문</button></div>
+        <p id="message" class="message" aria-live="polite"></p>
+        <div class="filters" id="filters">
+          <label>기간<select id="month"><option value="">선택</option><option value="2021-01">2021년 1월</option><option value="2020-12">2020년 12월</option></select></label>
+          <label>기기<select id="device"><option value="">선택</option><option value="mobile">모바일</option><option value="desktop">데스크톱</option><option value="all">모든 기기</option></select></label>
+          <label>나눠 보기<select id="group"><option value="none">전체 합계</option><option value="source">최초 사용자 유입별</option></select></label>
+        </div>
+        <button type="submit" class="primary" id="run">질문으로 조회</button>
+      </form>
+      <div class="basis"><h3>어떻게 세나요?</h3><p>같은 방문 세션에서 상품 조회, 장바구니, 구매를 순서대로 거친 세션을 셉니다.</p>
+      <p>유입별 결과는 최초 사용자 유입 기준입니다.</p></div>
+    </section>
+    <section class="card result-panel" aria-labelledby="results-heading"><div class="result-top"><div><h2 id="results-heading">조회 결과</h2><p id="subtitle">예시 질문을 조회하면 결과가 나타납니다.</p></div><button type="button" id="copy" hidden>회의용 요약 복사</button></div>
+      <div id="content" hidden>
+        <div class="highlight"><span>이탈률이 가장 큰 구간</span><strong id="finding"></strong><p id="finding-detail"></p></div>
+        <div id="bars" class="bars" aria-label="단계별 세션 수"></div>
+        <div class="table-wrap" id="comparison" hidden><table><thead><tr><th scope="col">최초 유입</th><th scope="col">방문</th><th scope="col">상품 조회</th><th scope="col">장바구니</th><th scope="col">구매</th></tr></thead><tbody id="rows"></tbody></table></div>
+        <details><summary>실행한 SQL과 조건</summary><pre id="sql"></pre></details>
+      </div>
+    </section>
+  </div>
+</main>
+</body></html>

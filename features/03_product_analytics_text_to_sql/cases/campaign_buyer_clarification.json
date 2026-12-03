@@ -1,0 +1,25 @@
+{
+  "case_id": "campaign_buyer_clarification",
+  "input": {
+    "request": "지난달 캠페인으로 들어와서 구매한 사람 수를 알려주세요.",
+    "reference_date": "2021-02-01"
+  },
+  "expected_first_turn": {
+    "status": "needs_clarification",
+    "period_start": "2021-01-01",
+    "period_end": "2021-01-31",
+    "metric": "unique_buyer_ids",
+    "clarification": "처음 사이트에 들어온 경로로 볼까요, 구매한 방문에서 들어온 경로로 볼까요?",
+    "choices": [
+      "first_user",
+      "purchase_session"
+    ],
+    "sql_executed": false
+  },
+  "follow_up": {
+    "reply": "처음 사이트에 들어온 경로를 기준으로 봐줘.",
+    "expected_attribution_scope": "first_user",
+    "expected_period_preserved": true,
+    "expected_sql_executed": false
+  }
+}
