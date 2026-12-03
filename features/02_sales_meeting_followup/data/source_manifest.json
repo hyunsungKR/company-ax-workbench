@@ -4,7 +4,6 @@
   "contains_real_personal_data": false,
   "contains_company_internal_data": false,
   "publication_status": "approved_for_public_repository",
-  "final_approval_path": "data/review/M01_M08_user_approval.json",
   "independent_review_path": "data/review/M01_M08_independent_review.json",
   "design_references": [
     {
