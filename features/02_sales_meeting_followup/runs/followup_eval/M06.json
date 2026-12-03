@@ -1,0 +1,287 @@
+{
+  "meeting": "M06",
+  "expected_owner_dates": [
+    [
+      "강민석",
+      "2027-01-07"
+    ],
+    [
+      "문하린",
+      "2027-01-06"
+    ],
+    [
+      "유다은",
+      "2027-01-11"
+    ],
+    [
+      "유다은",
+      "2027-01-12"
+    ],
+    [
+      "유다은",
+      "2027-01-14"
+    ]
+  ],
+  "expected_events": [
+    "2027-01-14 10:00",
+    "2027-01-14 16:00"
+  ],
+  "proposal": {
+    "company_id": "C006",
+    "items": [
+      {
+        "kind": "meeting_log",
+        "text": "M06 | 2026-12-17 09:30~10:05 | 현장 점검 보고서 자동화 파일럿 계획 협의. 해든에너지서비스와 남부사업소·서부사업소 대상 2027-01-18~2027-02-14 파일럿, 2027-01-14 10:00 및 16:00 온라인 교육을 확정했다. 파일럿 비용만 승인되었고 본계약은 미승인이다. 영업기회 OPP005(현장 점검 보고서 자동화 도입 검토)는 기존 단계 가격 협의로 확인됐다.",
+        "owner": "",
+        "date": "2026-12-17",
+        "evidence": "현장 운영은 2월 14일까지로 하죠. 결과 회의는 그다음 주에 하면 될 것 같습니다."
+      },
+      {
+        "kind": "task",
+        "text": "최신 안전점검 양식과 필수 문구를 전달한다.",
+        "owner": "문하린",
+        "date": "2027-01-06",
+        "evidence": "최신 안전점검 양식과 필수 문구는 제가 1월 6일까지 전달하겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "작성자와 검토자를 구분한 사용자 명단을 취합해 보낸다.",
+        "owner": "강민석",
+        "date": "2027-01-07",
+        "evidence": "사용자 명단은 제가 취합해서 1월 7일까지 보내겠습니다. 작성자와 검토자를 구분해서 드리겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "성공 기준 초안을 작성해 보낸다.",
+        "owner": "유다은",
+        "date": "2027-01-11",
+        "evidence": "성공 기준 초안을 제가 작성해서 1월 11일까지 보내겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "초기 설정본을 만들고 확인용 화면을 공유한다.",
+        "owner": "유다은",
+        "date": "2027-01-12",
+        "evidence": "저는 1월 11일까지 성공 기준 초안, 1월 12일까지 확인용 화면을 준비하겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "2027-01-14 10:00와 16:00에 같은 내용의 온라인 교육을 각각 50분씩 진행한다.",
+        "owner": "유다은",
+        "date": "2027-01-14",
+        "evidence": "두 시간 모두 가능합니다. 같은 내용으로 각각 50분씩 진행하겠습니다."
+      },
+      {
+        "kind": "next_contact",
+        "text": "온라인 현장 교육 참석 및 진행 — 2027-01-14 10:00, 50분",
+        "owner": "유다은",
+        "date": "2027-01-14",
+        "evidence": "1월 14일 오전 10시와 오후 4시면 두 교대조가 나눠서 들을 수 있습니다."
+      },
+      {
+        "kind": "next_contact",
+        "text": "온라인 현장 교육 참석 및 진행 — 2027-01-14 16:00, 50분",
+        "owner": "유다은",
+        "date": "2027-01-14",
+        "evidence": "교육은 1월 14일 오전 10시와 오후 4시로 확정하겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "성공 기준 초안 검토 및 안전 문구 오류 허용 수준 확정. 문하린의 내부 검토와 안전관리실장 의견이 필요하며 회신 날짜는 미정이다.",
+        "owner": "문하린",
+        "date": "",
+        "evidence": "초안을 받은 뒤 검토하겠습니다. 회신 날짜는 실장 일정 때문에 지금 약속하기 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "파일럿 결과 회의 일정 확정 및 초대 발송. 2027년 2월 셋째 주가 후보이나 임원 일정 확인 후 정한다.",
+        "owner": "",
+        "date": "",
+        "evidence": "아직 임원 일정이 나오지 않았습니다. 2월 셋째 주 정도로만 생각하고 초대는 나중에 보내 주세요."
+      },
+      {
+        "kind": "open_item",
+        "text": "차량 번호·작업자 얼굴이 포함된 사진의 제외 또는 비식별 처리 기준 확인 후 실제 사진 사용 범위를 정한다.",
+        "owner": "문하린",
+        "date": "",
+        "evidence": "파일럿에서는 그런 사진을 제외하거나 가리고 올리는 기준이 필요합니다. 제가 기존 촬영 지침을 확인해 보겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "회의 후 확정 일정과 준비 자료를 메일로 발송한다. 성공 기준 수치와 3월 계약 가능성은 확정 사항과 분리하고, 본계약 승인으로 보이지 않게 작성한다.",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "회의 후에는 확정된 일정과 준비 자료를 메일로 보내겠습니다. 성공 기준 수치와 3월 계약 가능성은 확정 사항과 분리해 적겠습니다."
+      },
+      {
+        "kind": "email_draft",
+        "text": "제목: 현장 점검 보고서 자동화 파일럿 확정 일정 및 준비 자료\n\n안녕하세요.\n\n오늘 협의한 파일럿 관련 확정 사항을 정리드립니다.\n\n- 대상 현장: 남부사업소, 서부사업소\n- 운영 기간: 2027년 1월 18일~2월 14일\n- 교육: 2027년 1월 14일 오전 10시 및 오후 4시, 각 50분 온라인 진행\n- 준비 자료: 최신 안전점검 양식·필수 문구 1월 6일까지, 사용자 명단 1월 7일까지\n- 확인용 화면 공유: 1월 12일까지\n\n성공 기준의 수치와 3월 계약 가능성은 아직 확정 사항이 아니며, 본계약은 승인된 상태가 아닙니다. 결과 회의 일정은 임원 일정을 확인한 뒤 별도로 안내드리겠습니다.\n\n감사합니다.",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "회의 후에는 확정된 일정과 준비 자료를 메일로 보내겠습니다."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "tool": "find_company",
+      "arguments": {
+        "query": "해든에너지서비스"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "query": "해든에너지서비스",
+        "normalized_query": "해든에너지서비스",
+        "matches": [
+          {
+            "company_id": "C006",
+            "legal_name": "해든에너지서비스",
+            "aliases": [
+              "해든",
+              "해든에너지"
+            ],
+            "industry": "에너지 설비",
+            "account_status": "active",
+            "match_type": "exact_legal_name",
+            "matched_value": "해든에너지서비스"
+          }
+        ],
+        "message": "고객사 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C006",
+        "query": "서지안"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "query": "서지안",
+        "matches": [
+          {
+            "contact_id": "CT009",
+            "company_id": "C006",
+            "full_name": "서지안",
+            "title": "구매기획팀 매니저",
+            "department": "구매기획팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C006",
+        "query": "문하린"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "query": "문하린",
+        "matches": [
+          {
+            "contact_id": "CT010",
+            "company_id": "C006",
+            "full_name": "문하린",
+            "title": "안전관리파트 책임",
+            "department": "안전관리파트",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C006",
+        "query": "강민석"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "query": "강민석",
+        "matches": [
+          {
+            "contact_id": "CT008",
+            "company_id": "C006",
+            "full_name": "강민석",
+            "title": "현장운영팀장",
+            "department": "현장운영팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C006"
+      },
+      "status": "completed",
+      "result": {}
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C006"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP005",
+            "company_id": "C006",
+            "opportunity_name": "현장 점검 보고서 자동화 도입 검토",
+            "stage": "가격 협의",
+            "estimated_amount_krw": 60000000,
+            "expected_close_date": null,
+            "budget_status": "승인 전",
+            "pilot_scope": "점검 양식 3종, 현장 5곳 제안 범위",
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    }
+  ],
+  "actual_owner_dates": [
+    [
+      "강민석",
+      "2027-01-07"
+    ],
+    [
+      "문하린",
+      "2027-01-06"
+    ],
+    [
+      "유다은",
+      "2027-01-11"
+    ],
+    [
+      "유다은",
+      "2027-01-12"
+    ],
+    [
+      "유다은",
+      "2027-01-14"
+    ]
+  ],
+  "owner_dates_match": true,
+  "event_dates_match": true
+}

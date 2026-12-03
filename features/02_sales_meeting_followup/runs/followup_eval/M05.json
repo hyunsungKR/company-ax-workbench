@@ -1,0 +1,199 @@
+{
+  "meeting": "M05",
+  "expected_owner_dates": [
+    [
+      "김현우",
+      "2026-12-12"
+    ]
+  ],
+  "expected_events": [],
+  "proposal": {
+    "company_id": "C006",
+    "items": [
+      {
+        "kind": "meeting_log",
+        "text": "가격 협의 결과: 현장운영팀은 기능 필요성을 긍정적으로 평가했으나, 적용 범위와 구매 조건은 미확정이다. 1개 양식·2개 현장 기준 수정 견적과 할인 가능 여부를 검토한다.",
+        "owner": "",
+        "date": "2026-12-09",
+        "evidence": "현장운영팀은 기능 필요성을 긍정적으로 평가했고, 구매 조건과 적용 범위는 미확정인 상태로 구분하겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "한 개 양식·두 개 현장 기준의 범위별 수정 견적을 작성해 서지안에게 전달한다. 승인되지 않은 할인율은 확정 표현으로 기재하지 않는다.",
+        "owner": "김현우",
+        "date": "2026-12-12",
+        "evidence": "범위별 구성과 수정 견적을 12월 12일까지 보내겠습니다."
+      },
+      {
+        "kind": "email_draft",
+        "text": "수신: 서지안\n제목: 현장 점검 보고서 자동화 수정 견적 전달\n\n안녕하세요, 서지안 매니저님.\n\n협의한 한 개 양식·두 개 현장 기준으로 범위별 구성과 수정 견적을 전달드립니다. 사진 분류와 관리자 검토 화면은 유지했으며, 작성자 18명·검토자 4명·월 보고서 300건 기준으로 산정했습니다. 보고서 건수는 계절에 따라 약 50건 변동될 수 있습니다.\n\n추가 할인 가능 여부는 내부 승인 전이므로 확정 금액으로 기재하지 않고, 승인 결과가 나오지 않은 경우 검토 중으로 표시했습니다.\n\n감사합니다.\n김현우 드림",
+        "owner": "김현우",
+        "date": "2026-12-12",
+        "evidence": "수정 견적은 12월 12일까지 전달하고, 할인과 단기 계약 조건은 승인 전까지 확정 표현을 쓰지 않겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "한 개 양식·두 개 현장, 작성자 18명·검토자 4명·월 보고서 약 300건과 변동량을 기준으로 사용료 구간을 재계산한다. 기한 미정.",
+        "owner": "유다은",
+        "date": "",
+        "evidence": "저는 한 개 양식과 두 개 현장, 작성자 18명과 검토자 4명을 기준으로 구성을 다시 계산하겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "단기 계약 또는 중도 종료 조건의 가능 여부를 계약 담당자에게 확인하고 회신 일정을 정한다. 기한 미정.",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "단기 계약 가능 여부는 제가 계약 담당자에게 확인해 보겠습니다. 답변 날짜는 담당자 일정을 본 뒤 메일로 말씀드리겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "예산 회의 전 남부사업소와 서부사업소 후보에 대해 각 사업소장 의견을 내부 확인한다. 날짜 미정.",
+        "owner": "강민석",
+        "date": "",
+        "evidence": "제가 두 사업소장에게 이야기해 보겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "고객 내부 예산 회의에서 수정 견적을 검토하고 예산 승인 여부를 확인한다. 12월 15일 회의 예정.",
+        "owner": "서지안",
+        "date": "2026-12-15",
+        "evidence": "12월 12일까지 주시면 제가 15일 회의 자료에 넣겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "예산 승인 후 양식 확정, 준비 기간, 사용자 교육 및 효과 측정 방법을 별도 합의한다. 1월 시작은 희망 시기이며 일정 미정.",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "그러면 1월은 고객 희망 시기로만 남기고 일정은 잡지 않겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "고객의 예산 회의 결과 연락을 기다린다. 별도 회신 날짜는 정하지 않음.",
+        "owner": "",
+        "date": "",
+        "evidence": "회의 결과는 정리되는 대로 연락드리겠습니다."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "tool": "find_company",
+      "arguments": {
+        "query": "해든에너지서비스"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "query": "해든에너지서비스",
+        "normalized_query": "해든에너지서비스",
+        "matches": [
+          {
+            "company_id": "C006",
+            "legal_name": "해든에너지서비스",
+            "aliases": [
+              "해든",
+              "해든에너지"
+            ],
+            "industry": "에너지 설비",
+            "account_status": "active",
+            "match_type": "exact_legal_name",
+            "matched_value": "해든에너지서비스"
+          }
+        ],
+        "message": "고객사 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C006",
+        "query": "강민석"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "query": "강민석",
+        "matches": [
+          {
+            "contact_id": "CT008",
+            "company_id": "C006",
+            "full_name": "강민석",
+            "title": "현장운영팀장",
+            "department": "현장운영팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C006"
+      },
+      "status": "completed",
+      "result": {}
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C006"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP005",
+            "company_id": "C006",
+            "opportunity_name": "현장 점검 보고서 자동화 도입 검토",
+            "stage": "가격 협의",
+            "estimated_amount_krw": 60000000,
+            "expected_close_date": null,
+            "budget_status": "승인 전",
+            "pilot_scope": "점검 양식 3종, 현장 5곳 제안 범위",
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C006",
+        "query": "서지안"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C006",
+        "query": "서지안",
+        "matches": [
+          {
+            "contact_id": "CT009",
+            "company_id": "C006",
+            "full_name": "서지안",
+            "title": "구매기획팀 매니저",
+            "department": "구매기획팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    }
+  ],
+  "actual_owner_dates": [
+    [
+      "김현우",
+      "2026-12-12"
+    ]
+  ],
+  "owner_dates_match": true,
+  "event_dates_match": true
+}

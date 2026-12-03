@@ -1,0 +1,207 @@
+{
+  "meeting": "M01",
+  "expected_owner_dates": [
+    [
+      "박준호",
+      "2026-11-28"
+    ],
+    [
+      "정하늘",
+      "2026-11-26"
+    ]
+  ],
+  "expected_events": [],
+  "proposal": {
+    "company_id": "C001",
+    "items": [
+      {
+        "kind": "meeting_log",
+        "text": "2026-11-25 10:00~10:25, 새봄정밀테크의 2번 생산라인 비전 검사 자동화 요구사항 미팅. 2번 라인은 파일럿 후보이며 확정되지 않았고, 예상 금액과 영업 단계는 유지한다. 정하늘은 11월 26일까지 데이터 준비 목록과 예시 파일을 보내고, 박준호는 11월 28일까지 검토용 샘플 이미지와 불량 기준표를 전달한다.",
+        "owner": "",
+        "date": "",
+        "evidence": "오늘 정리한 내용을 확인하겠습니다. 대상은 2번 라인이지만 파일럿 확정은 아닙니다. 정하늘 담당자가 11월 26일까지 데이터 준비 목록을 보내고, 박준호 팀장님이 11월 28일까지 샘플 이미지와 불량 기준표를 전달합니다."
+      },
+      {
+        "kind": "task",
+        "text": "데이터 준비 목록과 예시 파일을 정하늘 담당자에게 보낸다.",
+        "owner": "정하늘",
+        "date": "2026-11-26",
+        "evidence": "제가 필요한 파일 형식하고 최소 수량을 정리해서 보내드리겠습니다. 내일인 11월 26일까지 데이터 준비 목록을 보내겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "2번 라인 검토용 샘플 이미지와 불량 기준표를 정하늘 담당자에게 전달한다.",
+        "owner": "박준호",
+        "date": "2026-11-28",
+        "evidence": "그러면 제가 목록을 확인하고 11월 28일까지 샘플 이미지하고 불량 기준표를 전달하겠습니다."
+      },
+      {
+        "kind": "email_draft",
+        "text": "제목: [회의 후속] 2번 생산라인 비전 검사 자동화 데이터 준비 일정\n\n박준호 팀장님, 이수민 실장님,\n\n오늘 회의에서 논의한 내용을 정리드립니다.\n\n- 2번 생산라인은 파일럿 후보로 우선 검토하되, 파일럿 진행은 아직 확정하지 않습니다.\n- 정하늘 담당자가 11월 26일까지 필요한 파일 형식, 최소 수량, 예시 파일을 전달드리겠습니다.\n- 박준호 팀장님께서는 11월 28일까지 검토용 샘플 이미지와 불량 기준표를 전달해 주시기로 했습니다.\n- 설비 번호 등 외부 전달이 어려운 정보는 샘플 준비 과정에서 확인 부탁드립니다.\n- 다음 기술 검토 미팅은 12월 2일 오후를 후보로 두고, 일정 확정 후 다시 안내드리겠습니다.\n\n자료 준비 중 확인이 필요한 사항은 회신으로 문의 부탁드립니다.\n\n감사합니다.\n김현우 드림",
+        "owner": "",
+        "date": "",
+        "evidence": "회의 후 정리 메일을 보내드리겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "샘플 이미지에 설비 번호 등 외부 전달이 어려운 정보가 포함되는지 보안팀 확인이 필요하다. 샘플을 뽑으면서 확인한다.",
+        "owner": "",
+        "date": "",
+        "evidence": "설비 번호는 보일 수 있어서 보안팀에 확인해 보겠습니다. 문제가 있으면 가리고 전달하겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "샘플 검토 후 불량 유형별 수량과 촬영 조건을 확인하고, 미검출과 과검을 함께 고려한 측정 가능한 성능 기준을 제안한다. 미세 스크래치는 별도로 검토한다.",
+        "owner": "",
+        "date": "",
+        "evidence": "샘플을 본 뒤에 측정 가능한 기준을 먼저 제안드리겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "샘플 검토 결과를 바탕으로 기술 검토 미팅 일정을 확정한다. 12월 2일 오후는 후보일 뿐이며 확정하지 않았다.",
+        "owner": "",
+        "date": "",
+        "evidence": "12월 2일 오후를 후보로만 두고 일정은 등록하지 않겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "데이터 검토 결과 후 공장장 및 경영회의를 통한 최종 투자 승인 절차와 의사결정권자를 확인한다.",
+        "owner": "",
+        "date": "",
+        "evidence": "최종 투자 승인은 공장장하고 경영회의를 거쳐야 합니다. 아직 공장장에게 정식 보고한 단계는 아닙니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "자료 준비 중 확인이 필요한 사항이 생기면 고객이 메일로 문의한다.",
+        "owner": "",
+        "date": "",
+        "evidence": "자료 준비하면서 확인이 필요한 부분은 메일로 문의드리겠습니다."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "tool": "find_company",
+      "arguments": {
+        "query": "새봄정밀테크"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "query": "새봄정밀테크",
+        "normalized_query": "새봄정밀테크",
+        "matches": [
+          {
+            "company_id": "C001",
+            "legal_name": "새봄정밀테크",
+            "aliases": [
+              "새봄정밀",
+              "새봄테크"
+            ],
+            "industry": "자동차 부품 제조",
+            "account_status": "active",
+            "match_type": "exact_legal_name",
+            "matched_value": "새봄정밀테크"
+          }
+        ],
+        "message": "고객사 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C001"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C001",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP001",
+            "company_id": "C001",
+            "opportunity_name": "비전 검사 자동화 도입 검토",
+            "stage": "초기 상담",
+            "estimated_amount_krw": 180000000,
+            "expected_close_date": null,
+            "budget_status": "미확정",
+            "pilot_scope": "2번 생산라인 후보",
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C001",
+        "query": "박준호"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C001",
+        "query": "박준호",
+        "matches": [
+          {
+            "contact_id": "CT001",
+            "company_id": "C001",
+            "full_name": "박준호",
+            "title": "생산기술팀장",
+            "department": "생산기술팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C001"
+      },
+      "status": "completed",
+      "result": {}
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C001",
+        "query": "이수민"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C001",
+        "query": "이수민",
+        "matches": [
+          {
+            "contact_id": "CT002",
+            "company_id": "C001",
+            "full_name": "이수민",
+            "title": "품질혁신실장",
+            "department": "품질혁신실",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    }
+  ],
+  "actual_owner_dates": [
+    [
+      "박준호",
+      "2026-11-28"
+    ],
+    [
+      "정하늘",
+      "2026-11-26"
+    ]
+  ],
+  "owner_dates_match": true,
+  "event_dates_match": true
+}

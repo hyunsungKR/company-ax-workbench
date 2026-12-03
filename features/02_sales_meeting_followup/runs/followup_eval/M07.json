@@ -1,0 +1,198 @@
+{
+  "meeting": "M07",
+  "expected_owner_dates": [
+    [
+      "최가람",
+      "2026-12-18"
+    ]
+  ],
+  "expected_events": [],
+  "proposal": {
+    "company_id": "C005",
+    "items": [
+      {
+        "kind": "meeting_log",
+        "text": "M07 규제 문서 검토 자동화 파일럿 결과 회의. 기술문서 42건 파일럿 결과, 후속 제안서 요청, 감사 추적·데이터 보관·정보보안 검토 조건, 12월 18일 제안서 전달 약속을 확인함. 영업기회 OPP006은 파일럿 진행 단계이며 예산·구매·도입 시기는 미확정.",
+        "owner": "",
+        "date": "2026-12-11",
+        "evidence": "파일럿이 완료됐고 정식 제안서 요청도 받았으니 제안 검토 단계로 변경할 근거는 생긴 것 같습니다."
+      },
+      {
+        "kind": "task",
+        "text": "인허가 문서 검토 범위의 결과 요약과 후속 제안서를 12월 18일까지 전달. 제안서에는 운영 구조, 접근 권한, 감사 기록, 데이터 보관, 기술문서·변경 신청서 범위, 지원 가능한 양식 구분, 파일럿 제한 사항, 감사 추적 기록 예시 화면과 현재 제공 기능·추가 개발 항목을 포함.",
+        "owner": "최가람",
+        "date": "2026-12-18",
+        "evidence": "12월 18일까지 결과 요약과 후속 제안서를 보내겠습니다. 파일럿에서 확인한 제한 사항도 함께 넣겠습니다."
+      },
+      {
+        "kind": "email_draft",
+        "text": "수신: 백지수 인허가팀장님, 임도윤 품질보증실 매니저님\n제목: 규제 문서 검토 자동화 파일럿 결과 및 후속 제안서 전달 일정\n\n안녕하세요.\n\n이번 회의에서 확인한 파일럿 결과의 범위와 12월 18일까지 결과 요약 및 후속 제안서를 전달드리겠다는 약속을 정리드립니다. 제안서에는 운영 구조, 접근 권한, 감사 기록, 데이터 보관 항목과 함께 기술문서 및 변경 신청서의 지원 범위, 파일럿 제한 사항을 포함하겠습니다. 감사 추적 기록 예시는 현재 제공되는 기능과 추가 개발이 필요한 항목을 구분해 표시하겠습니다.\n\n인허가팀에서 긍정적으로 평가하신 기능과 품질보증실·정보보안 검토 등 추가 절차가 필요한 항목을 함께 구분해 작성하겠습니다.\n\n감사합니다.\n김현우 드림",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "회의 후 메일에는 파일럿 결과의 범위와 12월 18일 제안서 전달 약속을 적겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "결과 요약의 수치와 표현에 대해 백지수는 인허가팀 부분을, 임도윤은 품질 관련 표현을 검토하고 회신.",
+        "owner": "백지수·임도윤",
+        "date": "",
+        "evidence": "제가 인허가팀 부분을 보고, 임도윤 매니저가 품질 관련 표현을 보면 됩니다. 회신 기한은 내부 회의 전이면 좋겠지만 확답은 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "고객사 연말 내부 검토 회의는 12월 22일 예정이나 본부장 일정에 따라 변경 가능하며, 고객사 내부 회의이므로 별도 초대하지 않음.",
+        "owner": "",
+        "date": "2026-12-22",
+        "evidence": "12월 22일로 예정돼 있지만 본부장 일정 때문에 바뀔 수 있습니다. 저희 내부 회의라 별도 초대는 필요 없습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "내부 회의에서 동의하면 구매팀과 정보보안팀을 포함한 후속 자리를 잡을 예정이나 날짜는 미정.",
+        "owner": "",
+        "date": "",
+        "evidence": "내부 회의에서 동의가 되면 구매팀과 정보보안팀을 포함한 자리를 잡겠습니다. 그 날짜는 지금 정하기 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "품질보증실 검토, 본부장 승인, 예산 승인, 정보보안 검토가 남아 있어 구매 결정 또는 운영 승인으로 기록하지 않음.",
+        "owner": "",
+        "date": "",
+        "evidence": "품질보증실 검토와 본부장 승인이 남아 있습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "규정 개정이 필요한지 임도윤이 품질보증실장과 확인하나 회신 기한은 미정.",
+        "owner": "임도윤",
+        "date": "",
+        "evidence": "규정 개정 여부는 제가 품질보증실장과 확인하겠습니다. 언제까지 답한다고 약속하기는 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "파일럿 결과, 제안서 요청, 남은 승인 조건을 근거로 영업 단계 변경에 대한 내부 승인을 요청.",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "제가 바로 단계를 변경하지 않고, 파일럿 결과와 제안서 요청, 남은 승인 조건을 근거로 내부 승인을 요청하겠습니다."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "tool": "find_company",
+      "arguments": {
+        "query": "클리어메드랩"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "query": "클리어메드랩",
+        "normalized_query": "클리어메드랩",
+        "matches": [
+          {
+            "company_id": "C005",
+            "legal_name": "클리어메드랩",
+            "aliases": [
+              "클리어메드"
+            ],
+            "industry": "헬스케어",
+            "account_status": "active",
+            "match_type": "exact_legal_name",
+            "matched_value": "클리어메드랩"
+          }
+        ],
+        "message": "고객사 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C005",
+        "query": "임도윤"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C005",
+        "query": "임도윤",
+        "matches": [
+          {
+            "contact_id": "CT012",
+            "company_id": "C005",
+            "full_name": "임도윤",
+            "title": "품질보증실 매니저",
+            "department": "품질보증실",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C005",
+        "query": "백지수"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C005",
+        "query": "백지수",
+        "matches": [
+          {
+            "contact_id": "CT011",
+            "company_id": "C005",
+            "full_name": "백지수",
+            "title": "인허가팀장",
+            "department": "인허가팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C005"
+      },
+      "status": "completed",
+      "result": {}
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C005"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C005",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP006",
+            "company_id": "C005",
+            "opportunity_name": "규제 문서 검토 자동화 도입 검토",
+            "stage": "파일럿 진행",
+            "estimated_amount_krw": 0,
+            "expected_close_date": null,
+            "budget_status": "미승인",
+            "pilot_scope": "기술문서 검토 파일럿",
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    }
+  ],
+  "actual_owner_dates": [
+    [
+      "최가람",
+      "2026-12-18"
+    ]
+  ],
+  "owner_dates_match": true,
+  "event_dates_match": true
+}

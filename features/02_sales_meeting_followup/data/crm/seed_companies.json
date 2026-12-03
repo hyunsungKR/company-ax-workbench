@@ -1,0 +1,200 @@
+{
+  "dataset_type": "project_authored_synthetic",
+  "contains_real_company_data": false,
+  "companies": [
+    {
+      "company_id": "C001",
+      "legal_name": "새봄정밀테크",
+      "aliases": ["새봄정밀", "새봄테크"],
+      "industry": "자동차 부품 제조",
+      "account_status": "active"
+    },
+    {
+      "company_id": "C002",
+      "legal_name": "새봄정밀솔루션",
+      "aliases": ["새봄솔루션"],
+      "industry": "산업 장비 제조",
+      "account_status": "prospect"
+    },
+    {
+      "company_id": "C003",
+      "legal_name": "마루온로지스",
+      "aliases": ["마루온물류", "마루온"],
+      "industry": "물류",
+      "account_status": "active"
+    },
+    {
+      "company_id": "C004",
+      "legal_name": "담아온커머스",
+      "aliases": ["담아온"],
+      "industry": "이커머스",
+      "account_status": "inactive"
+    },
+    {
+      "company_id": "C005",
+      "legal_name": "클리어메드랩",
+      "aliases": ["클리어메드"],
+      "industry": "헬스케어",
+      "account_status": "active"
+    },
+    {
+      "company_id": "C006",
+      "legal_name": "해든에너지서비스",
+      "aliases": ["해든에너지", "해든"],
+      "industry": "에너지 설비",
+      "account_status": "active"
+    }
+  ],
+  "contacts": [
+    {
+      "contact_id": "CT001",
+      "company_id": "C001",
+      "full_name": "박준호",
+      "title": "생산기술팀장",
+      "department": "생산기술팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT002",
+      "company_id": "C001",
+      "full_name": "이수민",
+      "title": "품질혁신실장",
+      "department": "품질혁신실",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT003",
+      "company_id": "C001",
+      "full_name": "오민재",
+      "title": "공장기술파트장",
+      "department": "공장기술파트",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT004",
+      "company_id": "C003",
+      "full_name": "최윤서",
+      "title": "수도권센터 운영팀장",
+      "department": "수도권센터 운영팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT005",
+      "company_id": "C003",
+      "full_name": "이재현",
+      "title": "물류혁신파트 매니저",
+      "department": "물류혁신파트",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT006",
+      "company_id": "C003",
+      "full_name": "한소라",
+      "title": "정보시스템팀 책임",
+      "department": "정보시스템팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT007",
+      "company_id": "C003",
+      "full_name": "오승민",
+      "title": "정보보안팀 책임",
+      "department": "정보보안팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT008",
+      "company_id": "C006",
+      "full_name": "강민석",
+      "title": "현장운영팀장",
+      "department": "현장운영팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT009",
+      "company_id": "C006",
+      "full_name": "서지안",
+      "title": "구매기획팀 매니저",
+      "department": "구매기획팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT010",
+      "company_id": "C006",
+      "full_name": "문하린",
+      "title": "안전관리파트 책임",
+      "department": "안전관리파트",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT011",
+      "company_id": "C005",
+      "full_name": "백지수",
+      "title": "인허가팀장",
+      "department": "인허가팀",
+      "contact_status": "active"
+    },
+    {
+      "contact_id": "CT012",
+      "company_id": "C005",
+      "full_name": "임도윤",
+      "title": "품질보증실 매니저",
+      "department": "품질보증실",
+      "contact_status": "active"
+    }
+  ],
+  "opportunities": [
+    {
+      "opportunity_id": "OPP001",
+      "company_id": "C001",
+      "opportunity_name": "비전 검사 자동화 도입 검토",
+      "stage": "초기 상담",
+      "estimated_amount_krw": 180000000,
+      "expected_close_date": null,
+      "budget_status": "미확정",
+      "pilot_scope": "2번 생산라인 후보",
+      "pilot_start_date": null,
+      "final_decision_maker_status": "확인 중",
+      "opportunity_status": "open"
+    },
+    {
+      "opportunity_id": "OPP003",
+      "company_id": "C003",
+      "opportunity_name": "물류센터 작업지시 자동화 검토",
+      "stage": "초기 상담",
+      "estimated_amount_krw": 0,
+      "expected_close_date": null,
+      "budget_status": "미논의",
+      "pilot_scope": null,
+      "pilot_start_date": null,
+      "final_decision_maker_status": "확인 중",
+      "opportunity_status": "open"
+    },
+    {
+      "opportunity_id": "OPP005",
+      "company_id": "C006",
+      "opportunity_name": "현장 점검 보고서 자동화 도입 검토",
+      "stage": "가격 협의",
+      "estimated_amount_krw": 60000000,
+      "expected_close_date": null,
+      "budget_status": "승인 전",
+      "pilot_scope": "점검 양식 3종, 현장 5곳 제안 범위",
+      "pilot_start_date": null,
+      "final_decision_maker_status": "확인 중",
+      "opportunity_status": "open"
+    },
+    {
+      "opportunity_id": "OPP006",
+      "company_id": "C005",
+      "opportunity_name": "규제 문서 검토 자동화 도입 검토",
+      "stage": "파일럿 진행",
+      "estimated_amount_krw": 0,
+      "expected_close_date": null,
+      "budget_status": "미승인",
+      "pilot_scope": "기술문서 검토 파일럿",
+      "pilot_start_date": null,
+      "final_decision_maker_status": "확인 중",
+      "opportunity_status": "open"
+    }
+  ]
+}

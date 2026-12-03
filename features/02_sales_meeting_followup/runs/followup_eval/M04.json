@@ -1,0 +1,294 @@
+{
+  "meeting": "M04",
+  "expected_owner_dates": [
+    [
+      "박서연",
+      "2026-12-18"
+    ],
+    [
+      "한소라",
+      "2026-12-21"
+    ]
+  ],
+  "expected_events": [],
+  "proposal": {
+    "company_id": "C003",
+    "items": [
+      {
+        "kind": "meeting_log",
+        "text": "마루온로지스와 작업지시 자동화의 보안 및 시스템 연동 방식을 검토함. 파일 기반 검증과 연계 서버 방식의 데이터 흐름, 저장 항목·보관 기간, 역할별 권한과 접근 기록을 검토하기로 했으며, 물류관리시스템 인터페이스 자료를 바탕으로 후속 검토를 진행함.",
+        "owner": "",
+        "date": "",
+        "evidence": "오늘은 시스템 연동 방식과 보안 검토에 필요한 내용을 중심으로 보겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "파일 검증 방식과 연계 서버 방식의 데이터 흐름도, 저장 항목과 보관 기간 기본안, 역할별 권한 구분 및 접근 기록 항목을 작성해 전달",
+        "owner": "박서연",
+        "date": "2026-12-18",
+        "evidence": "파일 검증 방식과 연계 서버 방식의 데이터 흐름도를 나눠서 작성하겠습니다. 저장 항목과 보관 기간의 기본안도 넣어서 12월 18일까지 전달하겠습니다."
+      },
+      {
+        "kind": "task",
+        "text": "물류관리시스템 인터페이스 목록과 샘플 응답 형식을 메일로 전달",
+        "owner": "한소라",
+        "date": "2026-12-21",
+        "evidence": "인터페이스 목록과 샘플 응답 형식까지 확인해서 12월 21일까지 메일로 드리겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "운송 시스템 연계 가능 여부 확인. 담당 부서가 달라 기한은 정하지 않음.",
+        "owner": "한소라",
+        "date": "",
+        "evidence": "운송 시스템 연계 가능 여부는 담당 부서가 달라서 그 날짜까지 답하기 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "보안 검토 양식을 내부 결재 후 전달",
+        "owner": "오승민",
+        "date": "",
+        "evidence": "저희 보안 검토 양식도 보내 드려야 하는데, 이번 주에는 어렵고 다음 주 중에는 전달할 수 있을 것 같습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "제공 가능한 인증 방식과 암호화 항목을 자료에 포함",
+        "owner": "박서연",
+        "date": "",
+        "evidence": "자료에 포함해 주세요."
+      },
+      {
+        "kind": "open_item",
+        "text": "연계 주기와 시스템 부하 관련 기준 확인. 시간대별 후보는 검토하되 확정하지 않음.",
+        "owner": "한소라",
+        "date": "",
+        "evidence": "제가 부하 관련 기준도 같이 알아보겠습니다. 다만 성능팀 일정이 있어서 언제 답을 받을지는 모르겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "접속 기록 보관 기간을 고객사 내부 기준으로 확인",
+        "owner": "오승민",
+        "date": "",
+        "evidence": "제가 확인해 보긴 하겠지만, 지금은 6개월인지 1년인지 말씀드리기 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "작업지시 규칙을 운영팀 내부에서 추가 정리",
+        "owner": "이재현",
+        "date": "",
+        "evidence": "센터에서는 작업지시 규칙을 조금 더 정리해 두겠습니다. 그건 날짜를 정하지 않고 운영팀 내부에서 진행하겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "파일럿 검증 범위와 1월 둘째 주 희망 시기를 내부에서 조율. 일정은 확정하지 않음.",
+        "owner": "이재현",
+        "date": "",
+        "evidence": "내부에서 먼저 범위를 맞추겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "영업 단계 변경안을 내부 기준에 따라 검토 요청",
+        "owner": "김현우",
+        "date": "",
+        "evidence": "제가 임의로 변경하지 않고, 오늘 확인된 내용과 함께 내부 검토를 요청하겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "보안팀의 자료 검토 및 추가 질문 대응. 완료일은 미정.",
+        "owner": "오승민",
+        "date": "",
+        "evidence": "자료를 받으면 저희 보안팀에서 검토하겠습니다. 추가 질문이 생길 수는 있지만, 검토 완료 날짜는 지금 약속할 수 없습니다."
+      },
+      {
+        "kind": "email_draft",
+        "text": "제목: 작업지시 자동화 보안·연동 검토 후속 사항\n\n안녕하세요.\n오늘 회의에서 확인한 후속 사항을 아래와 같이 정리드립니다.\n\n1. 12월 18일까지: 파일 검증 방식과 연계 서버 방식의 데이터 흐름도, 저장 항목·보관 기간 기본안, 역할별 권한 구분 및 접근 기록 항목 전달\n2. 12월 21일까지: 물류관리시스템 인터페이스 목록 및 샘플 응답 형식 전달\n3. 별도 확인 사항: 운송 시스템 연계 가능 여부, 보안 검토 양식 전달 일정, 시스템 부하 기준과 연계 주기, 접속 기록 보관 기간\n\n파일 기반 검증은 1월 둘째 주를 희망 시기로만 남기고, 일정은 확정하지 않았습니다. 또한 보안 승인이나 현장 시스템 연결이 완료된 것으로 해석되지 않도록 진행하겠습니다.\n\n감사합니다.",
+        "owner": "김현우",
+        "date": "2026-12-16",
+        "evidence": "회의 후 메일에는 날짜가 정해진 두 건과 별도 확인 사항을 나눠서 적겠습니다."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "tool": "find_company",
+      "arguments": {
+        "query": "마루온로지스"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "query": "마루온로지스",
+        "normalized_query": "마루온로지스",
+        "matches": [
+          {
+            "company_id": "C003",
+            "legal_name": "마루온로지스",
+            "aliases": [
+              "마루온",
+              "마루온물류"
+            ],
+            "industry": "물류",
+            "account_status": "active",
+            "match_type": "exact_legal_name",
+            "matched_value": "마루온로지스"
+          }
+        ],
+        "message": "고객사 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C003",
+        "query": "오승민"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C003",
+        "query": "오승민",
+        "matches": [
+          {
+            "contact_id": "CT007",
+            "company_id": "C003",
+            "full_name": "오승민",
+            "title": "정보보안팀 책임",
+            "department": "정보보안팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C003",
+        "query": "한소라"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C003",
+        "query": "한소라",
+        "matches": [
+          {
+            "contact_id": "CT006",
+            "company_id": "C003",
+            "full_name": "한소라",
+            "title": "정보시스템팀 책임",
+            "department": "정보시스템팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C003",
+        "query": "이재현"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C003",
+        "query": "이재현",
+        "matches": [
+          {
+            "contact_id": "CT005",
+            "company_id": "C003",
+            "full_name": "이재현",
+            "title": "물류혁신파트 매니저",
+            "department": "물류혁신파트",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C003"
+      },
+      "status": "completed",
+      "result": {}
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C003"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C003",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP003",
+            "company_id": "C003",
+            "opportunity_name": "물류센터 작업지시 자동화 검토",
+            "stage": "초기 상담",
+            "estimated_amount_krw": 0,
+            "expected_close_date": null,
+            "budget_status": "미논의",
+            "pilot_scope": null,
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C003"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C003",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP003",
+            "company_id": "C003",
+            "opportunity_name": "물류센터 작업지시 자동화 검토",
+            "stage": "초기 상담",
+            "estimated_amount_krw": 0,
+            "expected_close_date": null,
+            "budget_status": "미논의",
+            "pilot_scope": null,
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C003"
+      },
+      "status": "completed",
+      "result": {}
+    }
+  ],
+  "actual_owner_dates": [
+    [
+      "박서연",
+      "2026-12-18"
+    ],
+    [
+      "한소라",
+      "2026-12-21"
+    ]
+  ],
+  "owner_dates_match": true,
+  "event_dates_match": true
+}

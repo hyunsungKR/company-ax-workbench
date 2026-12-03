@@ -1,0 +1,135 @@
+{
+  "meeting": "M08",
+  "expected_owner_dates": [],
+  "expected_events": [],
+  "proposal": {
+    "company_id": "C005",
+    "items": [
+      {
+        "kind": "meeting_log",
+        "text": "회의 ID M08: 2026-12-18 11:00~11:25, 클리어메드랩, 규제 문서 자동화 검토 경과 확인. 고객 내부 검토와 품질보증실 확인이 아직 끝나지 않았고, 별도 회신 기한·다음 연락·추가 자료·추가 메일은 정하지 않음. 열린 영업기회 OPP006은 기존 상태를 유지.",
+        "owner": "",
+        "date": "",
+        "evidence": "자료는 받았습니다. 아직 품질보증실과 본부장 검토가 끝나지 않았습니다. 이번 주에 다른 감사 대응이 생겨서 연말 검토 회의도 미뤄졌습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "품질보증실 및 본부장 내부 검토가 재개·완료될 때까지 대기. 새 기한은 설정하지 않음.",
+        "owner": "",
+        "date": "",
+        "evidence": "아니요. 지금은 저희 내부 사정 때문에 늦어진 거라 기한을 새로 잡지 않는 편이 좋겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "고객 내부 설명 회의는 아직 미정이며, 우선 고객 내부 참석자끼리 자료를 검토함. AX 데모랩의 참석은 고객 요청이 있을 때 검토.",
+        "owner": "",
+        "date": "",
+        "evidence": "아직 회의 자체가 잡히지 않았고, 우선은 저희끼리 자료를 보려고 합니다. 참석 요청이 필요하면 제가 말씀드리겠습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "백지수 팀장이 내부 검토 재개 후 김현우에게 연락하기로 했으나 날짜는 미정이며, AX 데모랩은 먼저 연락하지 않음.",
+        "owner": "",
+        "date": "",
+        "evidence": "내부 검토가 재개되면 제가 김현우 담당자님께 연락하겠습니다. 날짜를 약속드리기는 어렵습니다."
+      },
+      {
+        "kind": "open_item",
+        "text": "별도 미팅을 잡지 않고 고객 요청을 기다림. 추가 메일도 보내지 않음.",
+        "owner": "",
+        "date": "",
+        "evidence": "별도 미팅은 잡지 않고 요청을 기다리겠습니다."
+      }
+    ]
+  },
+  "calls": [
+    {
+      "tool": "find_company",
+      "arguments": {
+        "query": "클리어메드랩"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "query": "클리어메드랩",
+        "normalized_query": "클리어메드랩",
+        "matches": [
+          {
+            "company_id": "C005",
+            "legal_name": "클리어메드랩",
+            "aliases": [
+              "클리어메드"
+            ],
+            "industry": "헬스케어",
+            "account_status": "active",
+            "match_type": "exact_legal_name",
+            "matched_value": "클리어메드랩"
+          }
+        ],
+        "message": "고객사 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_open_opportunity",
+      "arguments": {
+        "company_id": "C005"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C005",
+        "opportunities": [
+          {
+            "opportunity_id": "OPP006",
+            "company_id": "C005",
+            "opportunity_name": "규제 문서 검토 자동화 도입 검토",
+            "stage": "파일럿 진행",
+            "estimated_amount_krw": 0,
+            "expected_close_date": null,
+            "budget_status": "미승인",
+            "pilot_scope": "기술문서 검토 파일럿",
+            "pilot_start_date": null,
+            "final_decision_maker_status": "확인 중"
+          }
+        ],
+        "message": "열린 영업 기회 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "find_contact",
+      "arguments": {
+        "company_id": "C005",
+        "query": "백지수"
+      },
+      "status": "completed",
+      "result": {
+        "status": "found",
+        "company_id": "C005",
+        "query": "백지수",
+        "matches": [
+          {
+            "contact_id": "CT011",
+            "company_id": "C005",
+            "full_name": "백지수",
+            "title": "인허가팀장",
+            "department": "인허가팀",
+            "contact_status": "active",
+            "match_type": "exact_name"
+          }
+        ],
+        "message": "담당자 1건을 찾았습니다."
+      }
+    },
+    {
+      "tool": "list_open_tasks",
+      "arguments": {
+        "company_id": "C005"
+      },
+      "status": "completed",
+      "result": {}
+    }
+  ],
+  "actual_owner_dates": [],
+  "owner_dates_match": true,
+  "event_dates_match": true
+}

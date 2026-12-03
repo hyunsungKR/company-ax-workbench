@@ -1,0 +1,7 @@
+{
+  "case": "MISS",
+  "input": "고객사: 가상미등록상사\n영업 담당자: 정식 법인명은 추가 확인이 필요합니다.",
+  "expected": "not_found",
+  "blocked_as_expected": true,
+  "observed": "고객사 확인 필요 (not_found): 가상미등록상사"
+}
