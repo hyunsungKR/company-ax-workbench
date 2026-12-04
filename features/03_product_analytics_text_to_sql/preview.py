@@ -130,7 +130,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json({"error": str(exc)}, 502)
 
     def send_json(self, payload, status=200):
-        self.send_bytes(json.dumps(payload, ensure_ascii=False).encode(), "application/json", status)
+        self.send_bytes(json.dumps(payload, ensure_ascii=False, default=str).encode(), "application/json", status)
 
     def send_bytes(self, content, mime, status=200):
         self.send_response(status)

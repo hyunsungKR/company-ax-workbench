@@ -4,7 +4,29 @@ const form = byId("ask-form");
 const choices = byId("ask-choices");
 let threadId = null;
 let busy = false;
-let finished = false;
+let awaitingApproval = false;
+
+function renderResult(result) {
+  byId("query-result").hidden = !result;
+  const table = byId("query-result-table");
+  table.replaceChildren();
+  if (!result) return;
+  const count = result.total_rows ?? result.rows.length;
+  const message = count > result.rows.length ? `${count}행 중 ${result.rows.length}행 표시` : `${count}행`;
+  byId("query-result-info").textContent = `${result.source} · ${message}`;
+  const head = table.createTHead().insertRow();
+  for (const name of result.columns) {
+    const cell = document.createElement("th");
+    cell.scope = "col";
+    cell.textContent = name;
+    head.append(cell);
+  }
+  const body = table.createTBody();
+  for (const row of result.rows) {
+    const tr = body.insertRow();
+    for (const value of row) tr.insertCell().textContent = value ?? "—";
+  }
+}
 
 function showError(message) {
   byId("ask-error").textContent = message;
@@ -12,13 +34,16 @@ function showError(message) {
 }
 
 async function send(message) {
-  if (busy || finished) return;
+  if (busy) return;
   busy = true;
   form.querySelectorAll("button").forEach((button) => { button.disabled = true; });
   choices.querySelectorAll("button").forEach((button) => { button.disabled = true; });
   const stateText = byId("ask-state");
   const previousStatus = stateText.textContent;
-  if (message === "generate_sql") stateText.textContent = "Codex가 SQL 초안을 작성하고 있어요.";
+  const isExecution = message === "run_bigquery";
+  const run = byId("run-bigquery");
+  run.disabled = true;
+  if (threadId) stateText.textContent = isExecution ? "BigQuery에서 조회하고 있어요." : "Codex가 요청을 확인하고 있어요.";
   showError("");
   try {
     const response = await fetch("/api/ask", {
@@ -28,17 +53,15 @@ async function send(message) {
     });
     const data = await response.json();
     if (!response.ok) throw new Error(data.error);
-    if (!threadId) byId("ask-original").textContent = message;
+    if (!isExecution && message !== "generate_sql") byId("ask-original").textContent = message;
     threadId = data.thread_id;
     byId("ask-review").hidden = false;
-    byId("ask-period").textContent = data.period;
-    byId("ask-metric").textContent = data.metric;
-    byId("ask-state").textContent = data.question || data.message;
-    byId("scope-line").hidden = !data.attribution;
-    byId("ask-scope").textContent = data.attribution || "";
+    byId("ask-state").textContent = data.question || data.explanation;
+    byId("ask-basis").hidden = !data.basis;
+    byId("ask-basis").textContent = data.basis || "";
     byId("ask-draft").hidden = !data.sql;
     byId("ask-sql").textContent = data.sql || "";
-    byId("draft-title").textContent = data.draft_source === "Codex" ? "Codex가 작성한 SQL" : "최초 유입 값 확인 SQL";
+    renderResult(data.query_result);
     choices.replaceChildren();
     choices.hidden = !data.choices;
     for (const [value, label] of Object.entries(data.choices || {})) {
@@ -48,25 +71,26 @@ async function send(message) {
       button.addEventListener("click", () => send(value));
       choices.append(button);
     }
-    finished = !data.choices;
+    awaitingApproval = data.status === "ready_for_codex";
     entry.value = "";
-    entry.placeholder = finished ? "다시 해보려면 ‘새로 시작’을 누르세요." :
-      (data.status === "ready_for_codex" ? "오른쪽에서 Codex 실행 버튼을 누르세요." : "유입 기준을 답하거나 오른쪽에서 선택하세요.");
-    if (!finished) entry.focus();
+    entry.placeholder = awaitingApproval ? "오른쪽에서 Codex 실행 버튼을 누르세요." : "조건을 답하거나 이어서 질문하세요.";
   } catch (error) {
     stateText.textContent = previousStatus;
     showError(error.message);
   } finally {
     busy = false;
+    run.disabled = !byId("query-result").hidden;
     form.querySelectorAll("button").forEach((button) => { button.disabled = false; });
     choices.querySelectorAll("button").forEach((button) => { button.disabled = false; });
-    byId("submit-request").disabled = finished;
+    byId("submit-request").disabled = awaitingApproval;
     byId("example").disabled = Boolean(threadId);
     byId("campaign-example").disabled = Boolean(threadId);
-    entry.disabled = finished;
+    entry.disabled = awaitingApproval;
+    if (!awaitingApproval) entry.focus();
   }
 }
 
+byId("run-bigquery").addEventListener("click", () => send("run_bigquery"));
 form.addEventListener("submit", (event) => {
   event.preventDefault();
   if (entry.value.trim()) send(entry.value.trim());
@@ -81,7 +105,7 @@ byId("campaign-example").addEventListener("click", () => {
 });
 byId("reset").addEventListener("click", () => {
   threadId = null;
-  finished = false;
+  awaitingApproval = false;
   entry.disabled = false;
   entry.value = "";
   entry.placeholder = "2021년 1월에 구매한 사람 수를 알려줘";
@@ -89,7 +113,9 @@ byId("reset").addEventListener("click", () => {
   byId("example").disabled = false;
   byId("campaign-example").disabled = false;
   byId("ask-review").hidden = true;
-  byId("ask-state").textContent = "질문에 답하면 조회 기준이 이곳에 표시됩니다.";
+  renderResult(null);
+  byId("run-bigquery").disabled = false;
+  byId("ask-state").textContent = "요청에 사용한 조회 기준이 이곳에 표시됩니다.";
   showError("");
   entry.focus();
 });
